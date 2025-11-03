@@ -1,0 +1,52 @@
+[
+  {
+    "timestamp": "2025-11-03T04:50:46.695155Z",
+    "query": "How do I cancel my subscription?",
+    "tokens_prompt": 571,
+    "tokens_completion": 137,
+    "total_tokens": 708,
+    "latency_ms": 3400.71,
+    "estimated_cost_usd": 0.00113,
+    "moderation_applied": false
+  },
+  {
+    "timestamp": "2025-11-03T04:51:03.813175Z",
+    "query": "How do I reset my password?",
+    "tokens_prompt": 571,
+    "tokens_completion": 137,
+    "total_tokens": 708,
+    "latency_ms": 2677.3,
+    "estimated_cost_usd": 0.00113,
+    "moderation_applied": false
+  },
+  {
+    "timestamp": "2025-11-03T04:51:23.956154Z",
+    "query": "What is my account balance?",
+    "tokens_prompt": 569,
+    "tokens_completion": 118,
+    "total_tokens": 687,
+    "latency_ms": 2129.3,
+    "estimated_cost_usd": 0.001089,
+    "moderation_applied": false
+  },
+  {
+    "timestamp": "2025-11-03T05:10:14.781050Z",
+    "query": "How do I reset my password?",
+    "tokens_prompt": 571,
+    "tokens_completion": 121,
+    "total_tokens": 692,
+    "latency_ms": 3622.19,
+    "estimated_cost_usd": 0.001098,
+    "moderation_applied": false
+  },
+  {
+    "timestamp": "2025-11-03T05:10:42.425391Z",
+    "query": "What is my billing information?",
+    "tokens_prompt": 569,
+    "tokens_completion": 121,
+    "total_tokens": 690,
+    "latency_ms": 2378.14,
+    "estimated_cost_usd": 0.001095,
+    "moderation_applied": false
+  }
+]

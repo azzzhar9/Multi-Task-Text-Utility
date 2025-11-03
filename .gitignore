@@ -1,0 +1,67 @@
+# Environment variables
+.env
+
+# Metrics log (generated at runtime)
+# Note: metrics/metrics.json is included as example for submission
+# metrics/*.json (but we keep metrics.json as example)
+metrics/*.tmp
+
+# Extra documentation files (not in deliverables)
+CODE_DOCUMENTATION.md
+SETUP_GUIDE.md
+QUICK_START.md
+VERIFICATION_REPORT.md
+REQUIREMENTS_COMPLIANCE.md
+REPOSITORY_SETUP.md
+SUBMISSION_CHECKLIST.md
+FILES_TO_COMMIT.md
+REPOSITORY_READY.md
+docs/
+
+# Temporary and test files
+debug_output.txt
+error.txt
+output.txt
+test_response.py
+tests/test_metrics.json
+Multi-Task-Text-Utility/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
